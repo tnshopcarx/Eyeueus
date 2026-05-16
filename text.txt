@@ -1,0 +1,218 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dood Hua Store - พรีเมียมดิจิทัลไฟล์</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 0.5);
+            transform: translateY(-5px);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #ffffff, #666666);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="text-2xl font-extrabold tracking-tighter uppercase">DOOD<span class="text-gray-500">HUA</span></div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+            <a href="#home" class="hover:text-gray-400 transition">หน้าแรก</a>
+            <a href="#products" class="hover:text-gray-400 transition">สินค้า</a>
+            <a href="#reviews" class="hover:text-gray-400 transition">รีวิว</a>
+            <a href="#contact" class="hover:text-gray-400 transition">ติดต่อ</a>
+        </div>
+        <button class="bg-white text-black px-5 py-2 rounded-full text-xs font-bold uppercase hover:bg-gray-200 transition">
+            เข้าสู่ระบบ
+        </button>
+    </nav>
+
+    <header id="home" class="relative h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.05),transparent)]"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-6xl md:text-8xl font-extrabold mb-6 gradient-text tracking-tighter">
+                LEVEL UP <br> YOUR SKILL
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light">
+                จำหน่ายไฟล์ Config และไฟล์ปรับแต่งประสิทธิภาพระดับพรีเมียม เพื่อประสบการณ์การเล่นที่เหนือกว่า
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#products" class="bg-white text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform inline-block">
+                    ดูสินค้าทั้งหมด
+                </a>
+                <a href="#contact" class="border border-white/20 px-10 py-4 rounded-full font-bold hover:bg-white/10 transition inline-block">
+                    ติดต่อสอบถาม
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold uppercase tracking-widest mb-2">HOT ITEMS</h2>
+            <div class="w-20 h-1 bg-white"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Product 1 -->
+            <div class="glass-card p-6 rounded-3xl group">
+                <div class="aspect-square bg-white/5 rounded-2xl mb-6 flex items-center justify-center overflow-hidden">
+                    <img src="https://placehold.co/400x400/000000/FFFFFF?text=VIP+FILE+V1" alt="Product" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl font-bold mb-2">VIP CONFIG V.1</h3>
+                <p class="text-gray-500 text-sm mb-6">ไฟล์ดูดหัวแบบพรีเมียม ปรับแต่งเพื่อความสมูทสูงสุด ลดแรงดีด 100%</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold">฿150</span>
+                    <button onclick="buyProduct('VIP CONFIG V.1')" class="bg-white text-black px-6 py-2 rounded-xl font-bold text-sm hover:invert transition">
+                        ซื้อเลย
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="glass-card p-6 rounded-3xl group border-white/40">
+                <div class="aspect-square bg-white/5 rounded-2xl mb-6 flex items-center justify-center overflow-hidden">
+                    <img src="https://placehold.co/400x400/FFFFFF/000000?text=ULTRA+HEAD" alt="Product" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-xl font-bold">ULTRA HEADSHOT</h3>
+                    <span class="bg-white text-black text-[10px] px-2 py-1 rounded font-black uppercase">แนะนำ</span>
+                </div>
+                <p class="text-gray-500 text-sm mb-6">ไฟล์ยอดนิยมที่โปรเพลเยอร์เลือกใช้ แม่นยำ ทะลุขีดจำกัด</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold">฿290</span>
+                    <button onclick="buyProduct('ULTRA HEADSHOT')" class="bg-white text-black px-6 py-2 rounded-xl font-bold text-sm hover:invert transition">
+                        ซื้อเลย
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="glass-card p-6 rounded-3xl group">
+                <div class="aspect-square bg-white/5 rounded-2xl mb-6 flex items-center justify-center overflow-hidden">
+                    <img src="https://placehold.co/400x400/1a1a1a/FFFFFF?text=LITE+VERSION" alt="Product" class="group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl font-bold mb-2">LITE SMOOTH</h3>
+                <p class="text-gray-500 text-sm mb-6">เน้นความลื่นไหลสำหรับมือถือสเปคต่ำ ปรับแต่งให้ยิงง่ายขึ้น</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold">฿99</span>
+                    <button onclick="buyProduct('LITE SMOOTH')" class="bg-white text-black px-6 py-2 rounded-xl font-bold text-sm hover:invert transition">
+                        ซื้อเลย
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white text-black">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-4xl mb-4">🚀</div>
+                <h4 class="font-bold mb-2 uppercase">ส่งด่วน</h4>
+                <p class="text-gray-600 text-sm">รับลิงก์ดาวน์โหลดทันทีหลังชำระเงิน</p>
+            </div>
+            <div>
+                <div class="text-4xl mb-4">🔒</div>
+                <h4 class="font-bold mb-2 uppercase">ปลอดภัย</h4>
+                <p class="text-gray-600 text-sm">ไฟล์สะอาด ปลอดภัยจากไวรัส 100%</p>
+            </div>
+            <div>
+                <div class="text-4xl mb-4">🛠️</div>
+                <h4 class="font-bold mb-2 uppercase">มีสอนติดตั้ง</h4>
+                <p class="text-gray-600 text-sm">มีคลิปสอนและทีมงานซัพพอร์ต 24 ชม.</p>
+            </div>
+            <div>
+                <div class="text-4xl mb-4">💎</div>
+                <h4 class="font-bold mb-2 uppercase">คุณภาพ</h4>
+                <p class="text-gray-600 text-sm">อัปเดตไฟล์ตามเวอร์ชันเกมตลอดเวลา</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div>
+                <div class="text-3xl font-extrabold tracking-tighter uppercase mb-4">DOOD<span class="text-gray-500">HUA</span></div>
+                <p class="text-gray-500 max-w-sm">แหล่งรวมไฟล์ปรับแต่งที่ดีที่สุดในไทย มั่นใจในคุณภาพและความปลอดภัย</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:bg-white hover:text-black transition">FB</a>
+                <a href="#" class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:bg-white hover:text-black transition">YT</a>
+                <a href="#" class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:bg-white hover:text-black transition">LN</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/5 text-center text-gray-600 text-xs">
+            © 2024 DOODHUA STORE. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <div id="modal" class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4">
+        <div class="glass-card p-8 rounded-3xl max-w-md w-full text-center">
+            <div class="text-5xl mb-4">🛒</div>
+            <h2 class="text-2xl font-bold mb-2">ยืนยันการสั่งซื้อ</h2>
+            <p id="product-name" class="text-gray-400 mb-6"></p>
+            <div class="bg-white/10 p-4 rounded-2xl mb-6 text-left">
+                <p class="text-xs uppercase text-gray-500 mb-1">ช่องทางชำระเงิน</p>
+                <p class="font-bold">TrueMoney Wallet / PromptPay</p>
+            </div>
+            <div class="flex gap-4">
+                <button onclick="closeModal()" class="flex-1 px-6 py-3 border border-white/10 rounded-xl hover:bg-white/5 transition">ยกเลิก</button>
+                <button onclick="confirmBuy()" class="flex-1 px-6 py-3 bg-white text-black rounded-xl font-bold hover:bg-gray-200 transition">ยืนยัน</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function buyProduct(name) {
+            const modal = document.getElementById('modal');
+            const pName = document.getElementById('product-name');
+            pName.innerText = "คุณกำลังสั่งซื้อ: " + name;
+            modal.style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        function confirmBuy() {
+            // ในที่นี้จำลองการทำงาน
+            const pName = document.getElementById('product-name').innerText;
+            alert("ขอบคุณที่สนใจ " + pName + "\nระบบจะนำคุณไปยังหน้าชำระเงิน (ตัวอย่าง)");
+            closeModal();
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>```
+
+```
